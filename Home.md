@@ -32,17 +32,28 @@ Develop a console-based trip planning application that allows users to organize 
 
 ## Use Cases
 * UC1: Create and manage trips
-  * [FR1: System shall let user create a new trip.](url)
-  * [FR2: System shall let user set trip start and end dates.](url)
+  * [FR1: System shall let user create a new trip.](https://github.com/Porgelo/CS690-FinalProject/issues/1)
+  * [FR2: System shall let user set trip start and end dates.](https://github.com/Porgelo/CS690-FinalProject/issues/2)
 * UC2: Add and view scheduled stops
-  * [FR3: System shall let user schedule stops on specific days.](url)
-  * [FR4: System shall display all stops scheduled for any given day.](url)
+  * [FR3: System shall let user schedule stops on specific days.](https://github.com/Porgelo/CS690-FinalProject/issues/3)
+  * [FR4: System shall display all stops scheduled for any given day.](https://github.com/Porgelo/CS690-FinalProject/issues/4)
 * UC3: Store reservation details
-  * [FR5: System shall let user store hotel reservation details (check-in/check-out times, etc.).](url)
-  * [FR6: System shall let user store confirmation numbers.](url)
+  * [FR5: System shall let user store hotel reservation details (check-in/check-out times, etc.).](https://github.com/Porgelo/CS690-FinalProject/issues/6)
+  * [FR6: System shall let user store confirmation numbers.](https://github.com/Porgelo/CS690-FinalProject/issues/7)
 * UC4: Save notes and ideas
-  * [FR7: System shall let user add and delete text notes.](url)
-  * [FR8: System shall let user view saved text notes.](url)
+  * [FR7: System shall let user add and delete text notes.](https://github.com/Porgelo/CS690-FinalProject/issues/8)
+  * [FR8: System shall let user view saved text notes.](https://github.com/Porgelo/CS690-FinalProject/issues/9)
 * UC5: View trip plan
-  * [FR9: System shall display all trip details in a summary view.](url)
-  * [FR10: System shall let user search specific trip information.](url)
+  * [FR9: System shall display all trip details in a summary view.](https://github.com/Porgelo/CS690-FinalProject/issues/10)
+  * [FR10: System shall let user search specific trip information.](https://github.com/Porgelo/CS690-FinalProject/issues/11)
+  * [NFR1: Display must be clear and readable in console format (Usability).](https://github.com/Porgelo/CS690-FinalProject/issues/12)
+
+# Constraints
+* The UI will be console-based.
+* Have to use dotnet latest version (.NET 10.0 currently)
+
+# Prioritization
+
+
+# Prototype
+
