@@ -1,7 +1,7 @@
 ### Download the executable
 * Go to the latest release:
   * https://github.com/Porgelo/CS690-FinalProject/releases/
-* Download the executable called `.zip`
+* Download the executable called `TripPlanner_v1.zip`
 * Unzip it in your local
 
 ### Running the application
