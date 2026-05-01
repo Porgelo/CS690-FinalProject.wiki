@@ -33,7 +33,7 @@ Develop a console-based trip planning application that allows users to organize 
 ### Use Cases
 * UC1: Create and manage trips
   * [FR1: System shall let user create a new trip.](https://github.com/Porgelo/CS690-FinalProject/issues/1)
-  * [FR2: System shall let user set trip start and end dates.](https://github.com/Porgelo/CS690-FinalProject/issues/2)
+  * [FR2: System shall let user view trips.](https://github.com/Porgelo/CS690-FinalProject/issues/2)
 * UC2: Add and view scheduled stops
   * [FR3: System shall let user schedule stops on specific days.](https://github.com/Porgelo/CS690-FinalProject/issues/3)
   * [FR4: System shall display all stops scheduled for any given day.](https://github.com/Porgelo/CS690-FinalProject/issues/4)
