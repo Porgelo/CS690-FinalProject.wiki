@@ -56,10 +56,10 @@ Develop a console-based trip planning application that allows users to organize 
 Requirements are prioritized based on how directly they address Noah's main problem of difficulty in accessing scattering trip information and details.
 
 ### High Priority
-* FR1, FR2, FR3, FR5, FR6, FR9
+* FR1, FR2, FR3, FR5, FR6, FR7, FR8, FR9
   * These are high priority because they directly solve the core issue of merging together and accessing trip information.
 ### Medium Priority
-* FR4, FR7, FR8, FR10, NFR1
+* FR4, FR10, NFR1
   * These are medium priority because they improve organization and usability of system but are not required at a basic level.
 
 ## Prototype
