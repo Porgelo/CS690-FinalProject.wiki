@@ -38,8 +38,8 @@ Develop a console-based trip planning application that allows users to organize 
   * [FR3: System shall let user schedule stops on specific days.](https://github.com/Porgelo/CS690-FinalProject/issues/3)
   * [FR4: System shall display all stops scheduled for any given day.](https://github.com/Porgelo/CS690-FinalProject/issues/4)
 * UC3: Store reservation details
-  * [FR5: System shall let user store hotel reservation details (check-in/check-out times, etc.).](https://github.com/Porgelo/CS690-FinalProject/issues/6)
-  * [FR6: System shall let user store confirmation numbers.](https://github.com/Porgelo/CS690-FinalProject/issues/7)
+  * [FR5: System shall let user store hotel reservation details (check-in/check-out times, confirmation #, etc.).](https://github.com/Porgelo/CS690-FinalProject/issues/6)
+  * [FR6: System shall let user view reservation details.](https://github.com/Porgelo/CS690-FinalProject/issues/7)
 * UC4: Save notes and ideas
   * [FR7: System shall let user add and delete text notes.](https://github.com/Porgelo/CS690-FinalProject/issues/8)
   * [FR8: System shall let user view saved text notes.](https://github.com/Porgelo/CS690-FinalProject/issues/9)
@@ -53,7 +53,15 @@ Develop a console-based trip planning application that allows users to organize 
 * Have to use dotnet latest version (.NET 10.0 currently)
 
 ## Prioritization
+Requirements are prioritized based on how directly they address Noah's main problem of difficulty in accessing scattering trip information and details.
 
+### High Priority
+* FR1, FR2, FR3, FR5, FR6, FR9
+  * These are high priority because they directly solve the core issue of merging together and accessing trip information.
+### Medium Priority
+* FR4, FR7, FR8, FR10, NFR1
+  * These are medium priority because they improve organization and usability of system but are not required at a basic level.
 
 ## Prototype
 
+<img width="870" height="971" alt="CS690-FinalProject excalidraw" src="https://github.com/user-attachments/assets/8281d987-63a5-4d9e-b9b4-2421fb80d6dc" />
