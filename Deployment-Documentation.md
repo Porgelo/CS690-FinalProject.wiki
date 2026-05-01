@@ -6,10 +6,10 @@ Before running the application, ensure the following are installed:
 ## Download and Run the Application
 
 1. Open a terminal and run:
- * git clone https://github.com/Porgelo/CS690-FinalProject.git
+  * git clone https://github.com/Porgelo/CS690-FinalProject.git
 2. Navigate into project folder:
- * cd CS690-FinalProject
+  * cd CS690-FinalProject
 3. Enter the command:
- * dotnet run
+  * dotnet run
 
 see [User Documentation](https://github.com/Porgelo/CS690-FinalProject/wiki/User-Documentation) for more information
