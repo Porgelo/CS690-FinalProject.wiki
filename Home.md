@@ -1,0 +1,48 @@
+Welcome to the CS690-FinalProject wiki!
+
+# Scenario
+## A Day in the Life of Noah
+
+### Morning 
+
+Noah opens their laptop to finalize plans for an upcoming road trip. The trip has been on the calendar for weeks, but the details still feel a bit scattered. There are hotel reservations saved in an email, notes about restaurants scribbled in a notebook, and a vague list of stops stored on Noah’s phone. 
+Scrolling through emails, Noah mutters, “Where did I put that confirmation number?” After a few minutes of searching, it turns up—but the process has already eaten into the morning. 
+
+### Late Morning 
+
+Noah takes a coffee break and opens a map app to double-check the driving route. It seems straightforward, but some of the stops feel a bit out of the way. Noah wonders if there’s a better way to organize everything into a single plan, something that lists the destinations day by day. 
+A coworker mentions using an online planner for trips, but Noah shakes their head. “I don’t want to sign up for another app. I just need something simple to keep my stops in order.” 
+
+### Lunch 
+
+At lunch, Noah scrolls through restaurant reviews for one of the planned stops. A few options sound promising, but there’s no easy way to save them for later. A napkin becomes the default solution, with a hastily scribbled list of “pizza,” “tacos,” and “coffee.” 
+Noah laughs at the growing stack of random notes. “This isn’t helping.” 
+
+### Afternoon 
+
+Noah gets a call from a travel buddy, asking about the itinerary. “When are we supposed to check in at the hotel again?” they ask. Noah flips through papers and opens the notes app on their phone but can’t find the exact time. “I’ll check and text you later,” Noah says, trying not to sound annoyed. 
+After the call, Noah adds another sticky note to the pile: “Consolidate trip details.” 
+
+### Evening 
+
+Sitting at the dining table, Noah looks at the scattered notes, emails, and screenshots. There’s a list of stops, some vague restaurant ideas, and hotel details—but it’s all fragmented. The excitement for the trip is turning into stress, but Noah doesn’t have the energy to fix it tonight.
+
+# Business Requirement
+Develop a console-based trip planning application that allows users to organize and easily access all trip-related information (itinerary, reservations, notes, etc.) in one place to improve efficiency and reduce stress while planning trips.
+
+## Use Cases
+* UC1: Create and manage trips
+  * [FR1: System shall let user create a new trip.](url)
+  * [FR2: System shall let user set trip start and end dates.](url)
+* UC2: Add and view scheduled stops
+  * [FR3: System shall let user schedule stops on specific days.](url)
+  * [FR4: System shall display all stops scheduled for any given day.](url)
+* UC3: Store reservation details
+  * [FR5: System shall let user store hotel reservation details (check-in/check-out times, etc.).](url)
+  * [FR6: System shall let user store confirmation numbers.](url)
+* UC4: Save notes and ideas
+  * [FR7: System shall let user add and delete text notes.](url)
+  * [FR8: System shall let user view saved text notes.](url)
+* UC5: View trip plan
+  * [FR9: System shall display all trip details in a summary view.](url)
+  * [FR10: System shall let user search specific trip information.](url)
