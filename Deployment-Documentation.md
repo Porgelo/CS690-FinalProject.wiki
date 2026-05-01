@@ -1,15 +1,11 @@
-## Requirements
-Before running the application, ensure the following are installed:
-* .NET 10.0
-* Git
+### Download the executable
+* Go to the latest release:
+  * https://github.com/Porgelo/CS690-FinalProject/releases/
+* Download the executable called `.zip`
+* Unzip it in your local
 
-## Download and Run the Application
-
-1. Open a terminal and run:
-  * git clone -b iteration-1 --single-branch https://github.com/Porgelo/CS690-FinalProject.git
-2. Navigate into project folder:
-  * cd CS690-FinalProject
-3. Enter the command:
-  * dotnet run
-
-see [User Documentation](https://github.com/Porgelo/CS690-FinalProject/wiki/User-Documentation) for more information
+### Running the application
+* Install dotnet runtime [.NET Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)
+* Go inside the directory you have unzipped
+* Run the following command in terminal
+  * `dotnet TripPlanner.dll`
