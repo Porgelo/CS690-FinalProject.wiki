@@ -1,40 +1,24 @@
-## Trip Planner v1.0.0
-
+This document is to show how to run and use a running application.
 This console application helps users organize trip information such as planned stops and reservation details in a single place.
 
-## Features
+### Run the application
+* You can follow the steps in the [deployment document](https://github.com/Porgelo/CS690-FinalProject/wiki/Deployment-Documentation) to run it in your local.
 
-### Create Trip
-Users can select "create" to create a trip by entering:
-* Trip name
-* Start date
-* End date
+### Usage
+* You will face a prompt to select create or view mode.
 
-### View Saved Trip Data
-Users can select "view" to display previously created trip data
+* Use create mode to create a trip, add stops, and add reservations.
+  * ![image](https://github.com/user-attachments/assets/91df5bc4-a3a2-4c07-823f-72c674106faf)
 
-### Add Scheduled Stop
-Users can add stops to their trip by entering:
-* Stop location
-* Date
-* Description
-
-### Add Reservation Details
-Users can store hotel reservation details:
-* Hotel name
-* Check-in time
-* Check-out time
-*Confirmation number
-
-### View Trip Summary
-Users can review their newly created trip in a summary:
-* Trip name and date range
-* Scheduled stops' details
-* Reservation details
-
-## How to Use
-1. Run the application
-2. Enter a mode:
-  * `create` - create a new trip and organize trip information
-  * `view` - view saved trip data
-3. Follow the prompts to input information (see Features) or view trip summary
+  * Enter trip name and start and end dates
+    * ![image](https://github.com/user-attachments/assets/72dd56e9-3100-4638-ba72-0b446aa4cd36)
+  * Add a stop (prompted to type out location, date, description)
+    * ![image](https://github.com/user-attachments/assets/0dea19e0-08f7-46de-a090-7cb44ac50662)
+  * Add a reservation (prompted to type out hotel name, check-in/check-out times, confirmation number)
+    * ![image](https://github.com/user-attachments/assets/093216fe-8132-456d-95d2-b86d9e1ddb91)
+  * View summary of current trip
+    * ![image](https://github.com/user-attachments/assets/79e873c9-10ba-426d-898e-4fce35e345f0)
+  * Continue adding stops and reservations or exit application
+* Use view mode to view all saved trips with associated stops and reservations.
+  * Display all trips
+    * ![image](https://github.com/user-attachments/assets/a573a849-0ba2-4cfe-a579-d3c93f02b412)
