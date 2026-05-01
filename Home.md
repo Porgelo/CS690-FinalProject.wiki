@@ -1,6 +1,6 @@
 Welcome to the CS690-FinalProject wiki!
 
-# Scenario
+## Scenario
 **A Day in the Life of Noah**
 
 **Morning**
@@ -27,10 +27,10 @@ After the call, Noah adds another sticky note to the pile: “Consolidate trip d
 
 Sitting at the dining table, Noah looks at the scattered notes, emails, and screenshots. There’s a list of stops, some vague restaurant ideas, and hotel details—but it’s all fragmented. The excitement for the trip is turning into stress, but Noah doesn’t have the energy to fix it tonight.
 
-# Business Requirement
+## Business Requirement
 Develop a console-based trip planning application that allows users to organize and easily access all trip-related information (itinerary, reservations, notes, etc.) in one place to improve efficiency and reduce stress while planning trips.
 
-## Use Cases
+### Use Cases
 * UC1: Create and manage trips
   * [FR1: System shall let user create a new trip.](https://github.com/Porgelo/CS690-FinalProject/issues/1)
   * [FR2: System shall let user set trip start and end dates.](https://github.com/Porgelo/CS690-FinalProject/issues/2)
@@ -48,12 +48,12 @@ Develop a console-based trip planning application that allows users to organize 
   * [FR10: System shall let user search specific trip information.](https://github.com/Porgelo/CS690-FinalProject/issues/11)
   * [NFR1: Display must be clear and readable in console format (Usability).](https://github.com/Porgelo/CS690-FinalProject/issues/12)
 
-# Constraints
+## Constraints
 * The UI will be console-based.
 * Have to use dotnet latest version (.NET 10.0 currently)
 
-# Prioritization
+## Prioritization
 
 
-# Prototype
+## Prototype
 
